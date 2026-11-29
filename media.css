@@ -274,6 +274,33 @@
   min-height: 1px;
 }
 
+.md-video-facade {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.md-video-thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.md-play-btn {
+  position: relative;
+  z-index: 1;
+  width: 72px;
+  height: 72px;
+  transition: transform 0.15s ease;
+}
+.md-video-facade:hover .md-play-btn { transform: scale(1.1); }
+
 /* ── GALLERY (placeholder) ──────────────────────────────────
    Grey box 1017×579, prev/next arrows, 3 amber dots
    ─────────────────────────────────────────────────────────── */
