@@ -1,0 +1,79 @@
+/* mobile-media.css — responsive overrides for media.html */
+
+@media (max-width: 1100px) {
+  .md-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .md-hero {
+    padding: 32px var(--page-px) 28px;
+  }
+  .md-intro {
+    font-size: 18px;
+  }
+  .md-subnav {
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .md-subnav-link {
+    font-size: 18px;
+  }
+
+  .md-section {
+    padding: 40px 0;
+  }
+  .md-h2 {
+    font-size: 28px;
+  }
+  .md-dot {
+    width: 24px;
+    height: 24px;
+  }
+
+  .md-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .md-card-pubname,
+  .md-card-title {
+    font-size: 18px;
+  }
+  .md-card-lang,
+  .md-card-link {
+    font-size: 16px;
+  }
+
+  .md-list-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .md-list-pub {
+    min-width: unset;
+  }
+  .md-list-pubname,
+  .md-list-title {
+    font-size: 18px;
+  }
+
+  .md-elec-heading {
+    gap: 10px;
+  }
+  .md-elec-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .md-video-desc {
+    font-size: 18px;
+  }
+  .md-video-wrap {
+    border-radius: 12px;
+  }
+
+  .md-gallery-placeholder {
+    font-size: 16px;
+  }
+  .md-gallery-btn--prev { left: -10px; }
+  .md-gallery-btn--next { right: -10px; }
+}

@@ -1,0 +1,335 @@
+/* media.css — Media page (newsroom)
+   Figma frame 2058:35, file 2ykFQwD7RJ3iigAf03uTOU.
+   All measurements from Figma fetch 2026-11-29. */
+
+/* ── HERO ───────────────────────────────────────────────────
+   bg #fffcf6, h≈244px, intro text + section jump links
+   ─────────────────────────────────────────────────────────── */
+.md-hero {
+  background: #fffcf6;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 48px var(--page-px) 40px;
+}
+
+.md-intro {
+  max-width: 934px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #202020;
+  line-height: 1.45;
+  margin: 0 0 32px;
+}
+
+.md-subnav {
+  display: flex;
+  gap: 40px;
+}
+
+.md-subnav-link {
+  font-size: 24px;
+  font-weight: 500;
+  color: #2a417d;
+  text-decoration: none;
+  border-bottom: 1.5px solid #2a417d;
+  padding-bottom: 2px;
+}
+.md-subnav-link:hover { color: var(--c-accent); border-color: var(--c-accent); }
+
+/* ── SHARED SECTION INNER ──────────────────────────────────── */
+.md-inner {
+  max-width: var(--max-w-content);
+  margin: 0 auto;
+  padding: 0 var(--page-px);
+}
+
+/* ── SECTION HEADINGS ──────────────────────────────────────
+   Amber dot + h2, matches fellowship.html fp-eyebrow style
+   ─────────────────────────────────────────────────────────── */
+.md-section {
+  padding: 56px 0;
+}
+
+.md-heading-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.md-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ffb337;
+  flex-shrink: 0;
+}
+
+.md-h2 {
+  font-family: var(--font-deco);
+  font-size: 36px;
+  font-weight: 700;
+  color: #2a417d;
+  margin: 0;
+}
+
+/* ── 3-COL CARD GRID ───────────────────────────────────────
+   Figma: 3 × 426px cards, 23px gap. bg #fffcf7, 2px #d9982e border.
+   Corner radius: top-left 0, top-right 0, bottom-right 27, bottom-left 27.
+   ─────────────────────────────────────────────────────────── */
+.md-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+  margin-bottom: 48px;
+}
+
+.md-card {
+  background: #fffcf7;
+  border: 2px solid #d9982e;
+  border-radius: 0 0 27px 27px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.md-card-img {
+  width: 100%;
+  height: 258px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+
+.md-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px 20px 20px;
+}
+
+.md-card-pub {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.md-card-logo {
+  width: auto;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.md-card-pubname {
+  font-size: 24px;
+  font-weight: 400;
+  color: #202020;
+  line-height: 1.2;
+}
+
+.md-card-title {
+  font-size: 24px;
+  font-weight: 400;
+  color: #202020;
+  line-height: 1.35;
+  margin: 0 0 auto;
+  flex: 1;
+}
+
+.md-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.md-card-lang {
+  font-size: 20px;
+  color: #7f7f7f;
+}
+
+.md-card-link {
+  font-size: 20px;
+  color: #7f7f7f;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.md-card-link:hover { color: #2a417d; }
+
+.md-card-link svg {
+  width: 12px;
+  height: 12px;
+  stroke: currentColor;
+  fill: none;
+  flex-shrink: 0;
+}
+
+/* ── PRESS LIST (PTI / ANI / Tribune) ──────────────────────
+   Full-width rows: logo+name column | article+footer column
+   ─────────────────────────────────────────────────────────── */
+.md-list {
+  border-top: 1px solid #e0e0e0;
+}
+
+.md-list-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 28px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.md-list-pub {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 242px;
+  flex-shrink: 0;
+}
+
+.md-list-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.md-list-pubname {
+  font-size: 24px;
+  font-weight: 400;
+  color: #202020;
+  line-height: 1.2;
+}
+
+.md-list-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.md-list-title {
+  font-size: 24px;
+  font-weight: 400;
+  color: #202020;
+  line-height: 1.35;
+  margin: 0 0 12px;
+}
+
+.md-list-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ── ELECTRONIC MEDIA NEWS ──────────────────────────────────
+   Icon + heading, video title, YouTube embed 871×491 r=27
+   ─────────────────────────────────────────────────────────── */
+.md-elec-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.md-elec-icon {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.md-elec-title-label {
+  font-size: 24px;
+  font-weight: 400;
+  color: #202020;
+}
+
+.md-video-desc {
+  font-size: 24px;
+  font-weight: 400;
+  color: #202020;
+  margin: 0 0 24px;
+  max-width: 933px;
+}
+
+.md-video-wrap {
+  max-width: 871px;
+  width: 100%;
+  aspect-ratio: 871 / 491;
+  border-radius: 27px;
+  overflow: hidden;
+}
+
+.md-video-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  min-height: 1px;
+}
+
+/* ── GALLERY (placeholder) ──────────────────────────────────
+   Grey box 1017×579, prev/next arrows, 3 amber dots
+   ─────────────────────────────────────────────────────────── */
+.md-gallery-wrap {
+  position: relative;
+  max-width: 1017px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.md-gallery-placeholder {
+  width: 100%;
+  aspect-ratio: 1017 / 579;
+  min-height: 200px;
+  background: #d9d9d9;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 20px;
+}
+
+.md-gallery-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 61px;
+  height: 61px;
+  background: #fff;
+  border: 2px solid #d9d9d9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #2a417d;
+  font-size: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+}
+.md-gallery-btn--prev { left: -30px; }
+.md-gallery-btn--next { right: -30px; }
+.md-gallery-btn:hover { background: #2a417d; color: #fff; border-color: #2a417d; }
+
+.md-gallery-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.md-gallery-dot {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #d9982e;
+  opacity: 0.4;
+}
+.md-gallery-dot--active { opacity: 1; }
