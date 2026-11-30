@@ -67,6 +67,9 @@
   .md-video-desc {
     font-size: 18px;
   }
+  .md-videos-row {
+    flex-direction: column;
+  }
   .md-video-wrap {
     border-radius: 12px;
   }

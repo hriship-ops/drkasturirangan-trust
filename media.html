@@ -332,29 +332,45 @@
             Electronic Media News
           </span>
         </div>
-        <p class="md-video-desc">
-          Dr Kasturirangan Trust — News Coverage
-        </p>
-        <div class="md-video-wrap md-video-facade" id="yt-facade"
-             role="button" tabindex="0" aria-label="Play: Dr Kasturirangan Trust — News Coverage">
-          <img class="md-video-thumb" src="assets/media/video-thumb-30s.jpg"
-               alt="Dr Kasturirangan Trust news panel discussion">
-          <div class="md-play-btn" aria-hidden="true">
-            <svg viewBox="0 0 72 72" fill="none">
-              <circle cx="36" cy="36" r="36" fill="rgba(0,0,0,0.55)"/>
-              <polygon points="28,20 56,36 28,52" fill="#fff"/>
-            </svg>
+        <div class="md-videos-row">
+          <!-- Video 1 — Electronic Media News -->
+          <div class="md-video-wrap md-video-facade" id="yt-facade-1"
+               role="button" tabindex="0" aria-label="Play: Dr Kasturirangan Trust — Electronic Media News">
+            <img class="md-video-thumb" src="assets/media/video-thumb-30s.jpg"
+                 alt="Dr Kasturirangan Trust news panel discussion">
+            <div class="md-play-btn" aria-hidden="true">
+              <svg viewBox="0 0 72 72" fill="none">
+                <circle cx="36" cy="36" r="36" fill="rgba(0,0,0,0.55)"/>
+                <polygon points="28,20 56,36 28,52" fill="#fff"/>
+              </svg>
+            </div>
+          </div>
+          <!-- Video 2 — National Media News -->
+          <div class="md-video-wrap md-video-facade" id="yt-facade-2"
+               role="button" tabindex="0" aria-label="Play: Dr Kasturirangan Trust — National Media News">
+            <img class="md-video-thumb" src="assets/media/video-thumb-2.jpg"
+                 alt="Dr Kasturirangan Trust national media coverage">
+            <div class="md-play-btn" aria-hidden="true">
+              <svg viewBox="0 0 72 72" fill="none">
+                <circle cx="36" cy="36" r="36" fill="rgba(0,0,0,0.55)"/>
+                <polygon points="28,20 56,36 28,52" fill="#fff"/>
+              </svg>
+            </div>
           </div>
         </div>
         <script>
           (function(){
-            var facade = document.getElementById('yt-facade');
-            function play(){
-              facade.innerHTML = '<iframe src="https://www.youtube.com/embed/-MWKNZov2u4?autoplay=1" title="Dr Kasturirangan Trust — News Coverage" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;display:block;"></iframe>';
-              facade.classList.remove('md-video-facade');
+            function makeFacade(id, src, title) {
+              var el = document.getElementById(id);
+              function play(){
+                el.innerHTML = '<iframe src="' + src + '?autoplay=1" title="' + title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;display:block;"></iframe>';
+                el.classList.remove('md-video-facade');
+              }
+              el.addEventListener('click', play);
+              el.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' ') play(); });
             }
-            facade.addEventListener('click', play);
-            facade.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' ') play(); });
+            makeFacade('yt-facade-1','https://www.youtube.com/embed/-MWKNZov2u4','Electronic Media News — Dr Kasturirangan Trust');
+            makeFacade('yt-facade-2','https://www.youtube.com/embed/WnIp3fy6mQ8','National Media News — Dr Kasturirangan Trust');
           })();
         </script>
       </div>
