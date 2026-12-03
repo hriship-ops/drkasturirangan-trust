@@ -174,8 +174,8 @@
 .team-card-readmore {
   position: absolute;
   top: 627px;
-  left: 247px;
-  width: 157px;
+  right: 22px;
+  width: auto;
   height: 42px;
   font-family: var(--font-main);
   font-size: 20px;
@@ -709,10 +709,11 @@ function showTeamView(view, btn) {
 
 /* -- Set initial section height for Trustees (active on load) -- */
 window.addEventListener('load', function() {
-  var section = document.getElementById('team-section');
-  var cards   = document.getElementById('team-cards-row');
+  var section   = document.getElementById('team-section');
+  var cards     = document.getElementById('team-cards-row');
+  var CARD_H    = 676; // matches .team-card { height: 676px } in CSS
   if (window.innerWidth > 768) {
-    section.style.minHeight = (cards.offsetTop + cards.scrollHeight + 60) + 'px';
+    section.style.minHeight = (cards.offsetTop + CARD_H + 60) + 'px';
   }
 });
 
