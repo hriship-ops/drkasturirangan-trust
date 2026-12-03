@@ -677,16 +677,20 @@ function showTeamView(view, btn) {
   esc.hidden     = true;
   section.classList.remove('profile-open');
 
-  // Show requested view and set min-height
+  // Show requested view and set min-height from content
   if (view === 'trustees') {
     cards.hidden = false;
     section.style.minHeight = '';
   } else if (view === 'council') {
     council.hidden = false;
-    if (window.innerWidth > 768) section.style.minHeight = '1363px';
+    if (window.innerWidth > 768) {
+      section.style.minHeight = (council.offsetTop + council.scrollHeight + 60) + 'px';
+    }
   } else if (view === 'esc') {
     esc.hidden = false;
-    if (window.innerWidth > 768) section.style.minHeight = '1046px';
+    if (window.innerWidth > 768) {
+      section.style.minHeight = (esc.offsetTop + esc.scrollHeight + 60) + 'px';
+    }
   }
 
   // Update tab active state
