@@ -214,11 +214,12 @@
   .council-members-grid,
   .esc-grid {
     flex-direction: column !important;
+    grid-template-columns: 1fr !important;
     gap: 0 !important;
   }
 
   .council-members-grid .team-list-member,
-  .esc-col,
+  .esc-grid .team-list-member,
   .esc-chair-row .team-list-member {
     flex: none !important;
     width: 100% !important;

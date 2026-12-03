@@ -318,14 +318,11 @@
   max-width: calc((100% - 160px) / 3);
 }
 
-/* 3-column layout for ESC Members &mdash; independent flex columns */
+/* 3-column CSS Grid for ESC Members — syncs row start positions */
 .esc-grid {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 0 80px;
-}
-.esc-col {
-  flex: 1;
-  min-width: 0;
 }
 
 .team-list-member {
@@ -602,39 +599,30 @@
 
     <p class="team-section-label">Members</p>
     <div class="esc-grid">
-      <!-- Column 1 -->
-      <div class="esc-col">
-        <div class="team-list-member">
-          <p class="team-list-name">Dr. Chetan Basavaraj Singai</p>
-          <p class="team-list-desc">Professor &amp; Dean, School of Law, Governance, and Public Policy</p>
-        </div>
-        <div class="team-list-member">
-          <p class="team-list-name">Prof. MB Rajani</p>
-          <p class="team-list-desc">Professor, School of Humanities<br>
-            National Institute of Advanced Studies</p>
-        </div>
+      <div class="team-list-member">
+        <p class="team-list-name">Dr. Chetan Basavaraj Singai</p>
+        <p class="team-list-desc">Professor &amp; Dean, School of Law, Governance, and Public Policy</p>
       </div>
-      <!-- Column 2 -->
-      <div class="esc-col">
-        <div class="team-list-member">
-          <p class="team-list-name">Smt. Githa Shankar</p>
-          <p class="team-list-desc">Founder, Brigade Foundation</p>
-        </div>
-        <div class="team-list-member">
-          <p class="team-list-name">Prof MK Sridhar</p>
-          <p class="team-list-desc">Founder Chancellor &amp; Board Member: Chanakya University (Bengaluru)</p>
-        </div>
+      <div class="team-list-member">
+        <p class="team-list-name">Smt. Githa Shankar</p>
+        <p class="team-list-desc">Founder, Brigade Foundation</p>
       </div>
-      <!-- Column 3 -->
-      <div class="esc-col">
-        <div class="team-list-member">
-          <p class="team-list-name">Dr. Leena Wadia</p>
-          <p class="team-list-desc">Vice Chancellor, The University of Trans-Disciplinary Health Sciences and Technology</p>
-        </div>
-        <div class="team-list-member">
-          <p class="team-list-name">Dr. Narayan Rao</p>
-          <p class="team-list-desc">Executive Director, SRM Group of Institutions</p>
-        </div>
+      <div class="team-list-member">
+        <p class="team-list-name">Dr. Leena Wadia</p>
+        <p class="team-list-desc">Vice Chancellor, The University of Trans-Disciplinary Health Sciences and Technology</p>
+      </div>
+      <div class="team-list-member">
+        <p class="team-list-name">Prof. MB Rajani</p>
+        <p class="team-list-desc">Professor, School of Humanities<br>
+          National Institute of Advanced Studies</p>
+      </div>
+      <div class="team-list-member">
+        <p class="team-list-name">Prof MK Sridhar</p>
+        <p class="team-list-desc">Founder Chancellor &amp; Board Member: Chanakya University (Bengaluru)</p>
+      </div>
+      <div class="team-list-member">
+        <p class="team-list-name">Dr. Narayan Rao</p>
+        <p class="team-list-desc">Executive Director, SRM Group of Institutions</p>
       </div>
     </div>
 
