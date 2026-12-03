@@ -681,7 +681,9 @@ function showTeamView(view, btn) {
   if (view === 'trustees') {
     cards.hidden = false;
     if (window.innerWidth > 768) {
-      section.style.minHeight = (cards.offsetTop + cards.scrollHeight + 60) + 'px';
+      var r = cards.getBoundingClientRect();
+      var s = section.getBoundingClientRect();
+      section.style.minHeight = (r.bottom - s.top + 60) + 'px';
     } else {
       section.style.minHeight = '';
     }
@@ -709,11 +711,12 @@ function showTeamView(view, btn) {
 
 /* -- Set initial section height for Trustees (active on load) -- */
 window.addEventListener('load', function() {
-  var section   = document.getElementById('team-section');
-  var cards     = document.getElementById('team-cards-row');
-  var CARD_H    = 676; // matches .team-card { height: 676px } in CSS
+  var section = document.getElementById('team-section');
+  var cards   = document.getElementById('team-cards-row');
   if (window.innerWidth > 768) {
-    section.style.minHeight = (cards.offsetTop + CARD_H + 60) + 'px';
+    var r = cards.getBoundingClientRect();
+    var s = section.getBoundingClientRect();
+    section.style.minHeight = (r.bottom - s.top + 60) + 'px';
   }
 });
 
