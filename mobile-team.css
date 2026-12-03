@@ -211,14 +211,12 @@
     border-radius: 16px !important;
   }
 
-  .council-chairs-grid,
   .council-members-grid,
   .esc-grid {
     flex-direction: column !important;
     gap: 0 !important;
   }
 
-  .council-chairs-grid .team-list-member,
   .council-members-grid .team-list-member,
   .esc-col,
   .esc-chair-row .team-list-member {

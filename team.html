@@ -299,18 +299,7 @@
   text-transform: uppercase;
 }
 
-/* 2-column grid for Advisory Council Chairpersons */
-.council-chairs-grid {
-  display: flex;
-  gap: 0 80px;
-  margin-bottom: 8px;
-}
-.council-chairs-grid .team-list-member {
-  flex: 1;
-  min-width: 0;
-}
-
-/* 3-column grid for Advisory Council Members */
+/* 3-column grid for Advisory Council (Chairpersons and Members share same grid) */
 .council-members-grid {
   display: flex;
   flex-wrap: wrap;
@@ -553,7 +542,7 @@
   <div id="council-content" class="team-list-view" hidden aria-label="Advisory Council">
 
     <p class="team-section-label">Chairpersons</p>
-    <div class="council-chairs-grid">
+    <div class="council-members-grid">
       <div class="team-list-member">
         <p class="team-list-name">Shri. M.R. Jaishankar</p>
         <p class="team-list-desc">Executive Chairman, Brigade Group</p>
