@@ -74,9 +74,6 @@
     border-radius: 12px;
   }
 
-  .md-gallery-placeholder {
-    font-size: 16px;
-  }
   .md-gallery-btn--prev { left: -10px; }
   .md-gallery-btn--next { right: -10px; }
 }

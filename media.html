@@ -387,18 +387,73 @@
       </div>
 
       <div class="md-gallery-wrap">
-        <div class="md-gallery-placeholder">
-          Gallery coming soon
+        <div class="md-gallery-viewport">
+          <div class="md-gallery-track" id="gallery-track">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-01.jpg" alt="Networking at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-02.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-03.jpg" alt="Lamp lighting ceremony at the inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-04.jpg" alt="Lamp lighting ceremony at the inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-05.jpg" alt="Lamp lighting ceremony at the inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-06.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-07.jpg" alt="Video address during the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-08.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-09.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-10.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-11.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-12.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-13.jpg" alt="Address at the Trust inauguration">
+            <img class="md-gallery-slide" src="assets/gallery/gallery-14.jpg" alt="Networking at the Trust inauguration">
+          </div>
         </div>
-        <button class="md-gallery-btn md-gallery-btn--prev" aria-label="Previous">&#8249;</button>
-        <button class="md-gallery-btn md-gallery-btn--next" aria-label="Next">&#8250;</button>
+        <button class="md-gallery-btn md-gallery-btn--prev" aria-label="Previous" onclick="galleryNav(-1)">&#8249;</button>
+        <button class="md-gallery-btn md-gallery-btn--next" aria-label="Next" onclick="galleryNav(1)">&#8250;</button>
       </div>
 
-      <div class="md-gallery-dots" aria-hidden="true">
+      <div class="md-gallery-dots" aria-hidden="true" id="gallery-dots">
         <div class="md-gallery-dot md-gallery-dot--active"></div>
         <div class="md-gallery-dot"></div>
         <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot"></div>
       </div>
+
+      <script>
+      (function() {
+        var idx   = 0;
+        var total = 14;
+        var track = document.getElementById('gallery-track');
+        var dots  = document.querySelectorAll('#gallery-dots .md-gallery-dot');
+        var touchX = 0;
+
+        window.galleryNav = function(dir) {
+          idx = (idx + dir + total) % total;
+          track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+          dots.forEach(function(d, i) {
+            d.classList.toggle('md-gallery-dot--active', i === idx);
+          });
+        };
+
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'ArrowLeft')  galleryNav(-1);
+          if (e.key === 'ArrowRight') galleryNav(1);
+        });
+
+        track.addEventListener('touchstart', function(e) { touchX = e.touches[0].clientX; }, { passive: true });
+        track.addEventListener('touchend',   function(e) {
+          var dx = e.changedTouches[0].clientX - touchX;
+          if (Math.abs(dx) > 40) galleryNav(dx < 0 ? 1 : -1);
+        });
+      })();
+      </script>
     </div>
   </section>
 

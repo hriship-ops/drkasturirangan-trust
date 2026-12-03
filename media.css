@@ -308,8 +308,8 @@
 }
 .md-video-facade:hover .md-play-btn { transform: scale(1.1); }
 
-/* ── GALLERY (placeholder) ──────────────────────────────────
-   Grey box 1017×579, prev/next arrows, 3 amber dots
+/* ── GALLERY ─────────────────────────────────────────────────
+   Sliding carousel, 1017×572, prev/next arrows, amber dots
    ─────────────────────────────────────────────────────────── */
 .md-gallery-wrap {
   position: relative;
@@ -318,17 +318,25 @@
   margin: 0 auto;
 }
 
-.md-gallery-placeholder {
+.md-gallery-viewport {
   width: 100%;
-  aspect-ratio: 1017 / 579;
-  min-height: 200px;
-  background: #d9d9d9;
-  border-radius: 8px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.md-gallery-track {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #888;
-  font-size: 20px;
+  transition: transform 0.4s ease;
+}
+
+.md-gallery-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  aspect-ratio: 1017 / 572;
+  object-fit: cover;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 .md-gallery-btn {
