@@ -123,8 +123,9 @@
 }
 
 .md-card-pubname {
-  font-size: 24px;
-  font-weight: 400;
+  font-family: var(--font-main);
+  font-size: 36px;
+  font-weight: 700;
   color: #202020;
   line-height: 1.2;
 }
@@ -202,8 +203,9 @@
 }
 
 .md-list-pubname {
-  font-size: 24px;
-  font-weight: 400;
+  font-family: var(--font-main);
+  font-size: 36px;
+  font-weight: 700;
   color: #202020;
   line-height: 1.2;
 }
