@@ -66,7 +66,7 @@
 }
 
 .md-h2 {
-  font-family: var(--font-deco);
+  font-family: var(--font-main);
   font-size: 36px;
   font-weight: 700;
   color: #2a417d;
@@ -124,8 +124,8 @@
 
 .md-card-pubname {
   font-family: var(--font-main);
-  font-size: 36px;
-  font-weight: 700;
+  font-size: 24px;
+  font-weight: 400;
   color: #202020;
   line-height: 1.2;
 }
@@ -204,8 +204,8 @@
 
 .md-list-pubname {
   font-family: var(--font-main);
-  font-size: 36px;
-  font-weight: 700;
+  font-size: 24px;
+  font-weight: 400;
   color: #202020;
   line-height: 1.2;
 }
