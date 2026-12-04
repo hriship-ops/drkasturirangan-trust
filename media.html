@@ -9,7 +9,7 @@
   <title>Media | Dr Kasturirangan Trust</title>
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="shared.css">
-  <link rel="stylesheet" href="media.css?v=dec4b">
+  <link rel="stylesheet" href="media.css?v=dec4c">
   <link rel="stylesheet" href="mobile-shared.css">
   <link rel="stylesheet" href="mobile-media.css">
 </head>
@@ -386,20 +386,20 @@
       </div>
 
       <div class="md-gallery-dots" aria-hidden="true" id="gallery-dots">
-        <div class="md-gallery-dot md-gallery-dot--active"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
-        <div class="md-gallery-dot"></div>
+        <div class="md-gallery-dot md-gallery-dot--active" onclick="galleryGoTo(0)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(1)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(2)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(3)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(4)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(5)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(6)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(7)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(8)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(9)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(10)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(11)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(12)"></div>
+        <div class="md-gallery-dot" onclick="galleryGoTo(13)"></div>
       </div>
 
       <script>
@@ -410,12 +410,19 @@
         var dots  = document.querySelectorAll('#gallery-dots .md-gallery-dot');
         var touchX = 0;
 
-        window.galleryNav = function(dir) {
-          idx = (idx + dir + total) % total;
+        function update() {
           track.style.transform = 'translateX(-' + (idx * 100) + '%)';
           dots.forEach(function(d, i) {
             d.classList.toggle('md-gallery-dot--active', i === idx);
           });
+        }
+        window.galleryNav = function(dir) {
+          idx = (idx + dir + total) % total;
+          update();
+        };
+        window.galleryGoTo = function(n) {
+          idx = n;
+          update();
         };
 
         document.addEventListener('keydown', function(e) {

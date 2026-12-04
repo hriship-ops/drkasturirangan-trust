@@ -373,5 +373,6 @@
   border-radius: 50%;
   background: #d9982e;
   opacity: 0.4;
+  cursor: pointer;
 }
 .md-gallery-dot--active { opacity: 1; }
